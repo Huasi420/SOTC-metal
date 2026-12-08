@@ -1,0 +1,16 @@
+/.DS_Store
+**/.DS_Store
+**/__pycache__/
+/out/
+/cache/
+/logs/
+/tmp/
+/output/
+/tools/native-build/
+/tools/zydis-build/
+/tools/spirv-cross-build/
+*.o
+*.dylib
+*.log
+*.pkg
+*.iso

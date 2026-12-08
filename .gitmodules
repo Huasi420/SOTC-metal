@@ -1,0 +1,27 @@
+[submodule "metal-renderer/gpu/third_party/fsr-vulkan"]
+	path = metal-renderer/gpu/third_party/fsr-vulkan
+	url = https://github.com/FireBurn/FSR-Vulkan.git
+[submodule "metal-renderer/gpu/third_party/imgui"]
+	path = metal-renderer/gpu/third_party/imgui
+	url = https://github.com/ocornut/imgui.git
+[submodule "metal-renderer/third_party/LibAtrac9"]
+	path = metal-renderer/third_party/LibAtrac9
+	url = https://github.com/Thealexbarney/LibAtrac9.git
+[submodule "sotc-runtime/gpu/third_party/fsr-vulkan"]
+	path = sotc-runtime/gpu/third_party/fsr-vulkan
+	url = https://github.com/FireBurn/FSR-Vulkan.git
+[submodule "sotc-runtime/gpu/third_party/imgui"]
+	path = sotc-runtime/gpu/third_party/imgui
+	url = https://github.com/ocornut/imgui.git
+[submodule "sotc-runtime/third_party/LibAtrac9"]
+	path = sotc-runtime/third_party/LibAtrac9
+	url = https://github.com/Thealexbarney/LibAtrac9.git
+[submodule "sotc-runtime/gpu/third_party/magic_enum"]
+	path = sotc-runtime/gpu/third_party/magic_enum
+	url = https://github.com/Neargye/magic_enum.git
+[submodule "sotc-runtime/gpu/third_party/miniz"]
+	path = sotc-runtime/gpu/third_party/miniz
+	url = https://github.com/richgel999/miniz.git
+[submodule "sotc-runtime/gpu/third_party/xbyak"]
+	path = sotc-runtime/gpu/third_party/xbyak
+	url = https://github.com/herumi/xbyak.git
